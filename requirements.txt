@@ -1,0 +1,13 @@
+# ── Gazelink requirements ──────────────────────────────────────────────────────
+# IMPORTANT: Use Python 3.11 or 3.12 — MediaPipe does NOT support Python 3.14!
+
+streamlit>=1.32.0
+streamlit-webrtc>=0.47.0
+mediapipe>=0.10.0
+opencv-python-headless>=4.8.0
+numpy>=1.24.0
+gtts>=2.3.2
+av>=10.0.0
+aiortc>=1.6.0
+pyautogui>=0.9.54        # Cursor movement + click
+pynput>=1.7.6            # Hotkey listener (Ctrl+G to toggle cursor)
