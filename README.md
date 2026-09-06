@@ -18,7 +18,7 @@
 
 ## 🖥️ Requirements
 
-- Python **3.9 or higher**
+- Python **3.11 or 3.12** (⚠️ MediaPipe does **not** support Python 3.14 — and 3.9/3.10 are untested. Stick to 3.11/3.12 for a smooth install.)
 - A working **webcam** (built-in or USB)
 - Internet connection (for Google TTS)
 - Good lighting
