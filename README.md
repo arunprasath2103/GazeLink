@@ -31,8 +31,8 @@
 
 If you have git:
 ```bash
-git clone <your-repo-url>
-cd gazelink
+git clone "https://github.com/arunprasath2103/GazeLink"
+cd GazeLink
 ```
 
 Or just put all the `.py` files in one folder.
